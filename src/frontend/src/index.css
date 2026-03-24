@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: 63.5 0.12 85;
+    --primary-foreground: 98 0 0;
+    --foreground: 18.5 0.05 45;
+    --card-foreground: 18.5 0.05 45;
+    --popover-foreground: 18.5 0.05 45;
+    --background: 96 0.01 85;
+    --card: 99 0.005 85;
+    --popover: 99 0.005 85;
+    --muted: 90 0.025 80;
+    --muted-foreground: 45 0.04 50;
+    --accent: 90 0.025 80;
+    --accent-foreground: 18.5 0.05 45;
+    --border: 85 0.03 80;
+    --input: 85 0.03 80;
+    --ring: 63.5 0.12 85;
+    --destructive: 50 0.22 25;
+    --destructive-foreground: 98 0 0;
+    --secondary: 90 0.025 80;
+    --secondary-foreground: 18.5 0.05 45;
+    --radius: 0.5rem;
+    --gold: 63.5 0.12 85;
+    --gold-dark: 58 0.13 80;
+    --brown-dark: 18.5 0.07 45;
+    --brown-deeper: 15 0.07 40;
+    --beige: 90 0.025 80;
+    --beige-light: 93 0.015 82;
+    --body-text: 22 0.055 48;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "DM Sans", sans-serif;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Playfair Display", serif;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
